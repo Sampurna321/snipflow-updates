@@ -1,10 +1,10 @@
 {
-  "version": "1.0.6",
-  "notes": "Chat shortcuts in Messenger and other rich chats are no longer cancelled when the chat only reports focus again. Typing, clicks and window changes still cancel them.\nFill-in forms keep Insert available while a browser chat updates its focus.\nIf a chat shortcut is cancelled, the message now names the exact check.",
+  "version": "1.0.7",
+  "notes": "A fresh look: a graphite theme with a violet accent, pill navigation, a raised library card and a new logo. Your folders, snippets and settings are unchanged.\nPop-up dialogs now open in the centre of the window.",
   "platforms": {
     "windows-x86_64": {
-      "url": "https://github.com/Sampurna321/snipflow-updates/releases/download/v1.0.6/SnipFlow-1.0.6-windows-x64-setup.exe",
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVRYXQrdG40STU4Q0hicWgzUU1oN2pJZ0RUSE1pS0RYalNHYnIrOWNqZU94Z3hUWFpZb1JHR25IdkZ1dEdPQjlVWnR2S2lrVEozWC9uZ0lySDBJMGJVY21nVXZ2MzdzYmdzPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk3MTc3MDE5CWZpbGU6U25pcEZsb3ctMS4wLjYtd2luZG93cy14NjQtc2V0dXAuZXhlCXZlcnNpb246MS4wLjYKZkkyNUNCbDhhYmc1dnJISytHMUNoYnlBQ2l2ck9ISklDbHdjVDJycHNSeVgwbXlGaU03Z1RxTXo5YjRMRGNpSUhuMytEVG5KeVZvUUN2Mk5EbHdoQ0E9PQo="
+      "url": "https://github.com/Sampurna321/snipflow-updates/releases/download/v1.0.7/SnipFlow-1.0.7-windows-x64-setup.exe",
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVRYXQrdG40STU4Q0FqWHVCTVM2ZTUrR1RBdGdYNVNSaE9mODYrT0swcjFHVHZQZXN6T2VEZ1FBcXBqbm5OZUprVUJUNFIySVhBMmlxY1lSb1RhVGdnWllKT2RaY0MvckFzPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk3MTgxMTE2CWZpbGU6U25pcEZsb3ctMS4wLjctd2luZG93cy14NjQtc2V0dXAuZXhlCXZlcnNpb246MS4wLjcKcU05OFlyR3ZsaHJOTDdiZjk4V2lLK3ExZTRkeEhDbE8reVhXZm1DcmlsWTJObGY2Mzd2Wk94MTYxYVUwUGk2Um5kYzV3Ni81dlFSZm5BakhhN3FSQkE9PQo="
     }
   }
 }
